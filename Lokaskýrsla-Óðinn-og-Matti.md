@@ -1,4 +1,4 @@
-## Óðinn Benediktsson og Matthías Ólafur Matthíasson
+## Óðinn Benediktsson og Matthías
 
   ### Verkefnið okkar er bíomynda síða sem er tengd við mysql og það er hægt að bæta við myndum uppfæra myndir og eyða myndum ef maður er admin en ekki sem venjulegur notandi.
 
